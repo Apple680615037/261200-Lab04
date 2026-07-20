@@ -70,7 +70,8 @@ public class HealthRecord {
     }
 
     public static String getClassDetails() {
-        return "The tallest height (cm): " + getTallestHeight() + "\n" +
-                "The shortest height (cm): " + getShortestHeight();
+        return "Tallest: " + getTallestHeight() +
+                ", Shortest: " + getShortestHeight() +
+                ", Average: " + getAverageHeight();
     }
 }
